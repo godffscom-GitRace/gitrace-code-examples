@@ -1,0 +1,5 @@
+CREATE TABLE scores (name VARCHAR(20), score INT);
+
+INSERT INTO scores VALUES ('Alex', 95), ('Sam', 72), ('Mina', 88);
+
+SELECT name, score FROM scores ORDER BY score DESC LIMIT 2;

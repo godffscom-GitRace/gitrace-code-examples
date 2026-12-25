@@ -1,0 +1,7 @@
+CREATE TABLE products (name VARCHAR(20), price INT);
+
+INSERT INTO products VALUES ('coffee', 4500), ('cake', 6000);
+
+UPDATE products SET price = price + 500 WHERE name = 'coffee';
+
+SELECT name, price FROM products;

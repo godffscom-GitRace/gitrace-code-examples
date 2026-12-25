@@ -1,0 +1,5 @@
+CREATE TABLE orders (item VARCHAR(20), qty INT);
+
+INSERT INTO orders VALUES ('coffee', 2), ('cake', 1), ('coffee', 3);
+
+SELECT item, SUM(qty) AS total FROM orders GROUP BY item;
