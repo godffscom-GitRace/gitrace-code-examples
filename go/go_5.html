@@ -1,0 +1,12 @@
+package main
+
+import "fmt"
+
+func main() {
+	numbers := []int{3, 8, 5, 12, 7, 4}
+	for _, n := range numbers {
+		if n%2 == 0 {
+			fmt.Println(n, "is even")
+		}
+	}
+}

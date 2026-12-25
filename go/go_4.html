@@ -1,0 +1,17 @@
+package main
+
+import "fmt"
+
+func grade(score int) string {
+	if score >= 90 {
+		return "A"
+	}
+	if score >= 80 {
+		return "B"
+	}
+	return "C"
+}
+
+func main() {
+	fmt.Println(grade(95), grade(82), grade(70))
+}
