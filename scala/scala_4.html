@@ -1,0 +1,9 @@
+def grade(score: Int): String =
+  if score >= 90 then "A"
+  else if score >= 80 then "B"
+  else "C"
+
+@main def run(): Unit =
+  println(grade(95))
+  println(grade(82))
+  println(grade(70))

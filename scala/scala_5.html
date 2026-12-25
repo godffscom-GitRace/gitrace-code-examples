@@ -1,0 +1,5 @@
+@main def run(): Unit =
+  val numbers = List(3, 8, 5, 12, 7, 4)
+  numbers
+    .filter(_ % 2 == 0)
+    .foreach(n => println(s"$n is even"))
